@@ -1,0 +1,1 @@
+[B站音乐解读UP主赚钱套路](https://mp.weixin.qq.com/s?__biz=MzU1ODM2NTM4Nw==&mid=2247484061&idx=1&sn=88e8e507f007f3f0157df01d73c87174&chksm=fc26ed39cb51642fb42541bb023476899e9e660de02f70fd159b7cce13384476ab0b8202db19&token=1822459670&lang=zh_CN#rd)
