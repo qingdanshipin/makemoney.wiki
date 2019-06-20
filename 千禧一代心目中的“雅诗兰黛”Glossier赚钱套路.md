@@ -1,0 +1,1 @@
+[千禧一代心目中的“雅诗兰黛”Glossier赚钱套路](https://mp.weixin.qq.com/s?__biz=MzU1ODM2NTM4Nw==&mid=2247484811&idx=1&sn=aaed17a5d2eae2ade989096074adc112&chksm=fc26ea2fcb516339b737ffb1056b874dde5bfa90f19fb5e828589b90a012d775afdb006c0123&token=1822459670&lang=zh_CN#rd)
