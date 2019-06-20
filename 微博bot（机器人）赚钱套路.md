@@ -1,0 +1,1 @@
+[微博bot（机器人）赚钱套路](https://mp.weixin.qq.com/s?__biz=MzU1ODM2NTM4Nw==&mid=2247484384&idx=1&sn=6d59e14aeb1570fd537c85e4cfcfdc87&chksm=fc26ec44cb5165528f1dc3f58621c8fad95aa475bc82721ef733917559fc327fe18845d943d6&token=1822459670&lang=zh_CN#rd)
