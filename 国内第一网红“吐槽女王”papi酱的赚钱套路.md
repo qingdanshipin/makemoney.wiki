@@ -1,0 +1,1 @@
+[国内第一网红“吐槽女王”papi酱的赚钱套路](https://mp.weixin.qq.com/s?__biz=MzU1ODM2NTM4Nw==&mid=2247485907&idx=1&sn=ab2b98345bc97dae1863f2c0664b2394&chksm=fc26e677cb516f61d5939a11513073cd7c6241571b68ff3de64a4b228f17e6f50f06eb7636c8&token=1822459670&lang=zh_CN#rd)
