@@ -1,0 +1,1 @@
+[B站字幕组UP主赚钱套路](https://mp.weixin.qq.com/s?__biz=MzU1ODM2NTM4Nw==&mid=2247484175&idx=1&sn=c5aa6c381c157ae4fbc22ab3e0008337&chksm=fc26ecabcb5165bd51e6afbd603810272e835e733eab9f1c8ca7178577ea45c1c9680efb47a8&token=1822459670&lang=zh_CN#rd)
