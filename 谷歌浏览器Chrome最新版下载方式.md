@@ -1,0 +1,1 @@
+[谷歌浏览器Chrome最新版下载方式](https://mp.weixin.qq.com/s?__biz=MzU1ODM2NTM4Nw==&mid=2247483933&idx=1&sn=0577bba04d67352c055bc990867ea8d2&chksm=fc26edb9cb5164af9731260e0ddc79696d1509d0fa3345c5e4353207ceabcc9961927c1379f2&token=1822459670&lang=zh_CN#rd)
